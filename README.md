@@ -1,5 +1,7 @@
 # Knowcast Skill
 
+[![skills.sh](https://skills.sh/b/knowcast-app/knowcast-skill)](https://skills.sh/knowcast-app/knowcast-skill)
+
 This repository contains the Knowcast explainer skill for agents. The skill helps an agent call the Knowcast public API, create an explainer video from a prompt, poll until the generation is ready, and return the final video download URL.
 
 ## What Is Knowcast?
@@ -31,6 +33,12 @@ The `knowcast-explainer` skill is designed for one agent action:
 3. Return the final `videoDownloadUrl` when the video is ready.
 
 The public product contract is intentionally simple: prompt in, finished video URL out. The skill should not expose Knowcast's internal preview or finalization phases unless the user explicitly asks for diagnostics.
+
+Install it with:
+
+```bash
+npx skills add knowcast-app/knowcast-skill --skill knowcast-explainer
+```
 
 ## Required Configuration
 
